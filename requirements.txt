@@ -1,0 +1,7 @@
+pyspark
+streamlit
+pandas
+folium
+streamlit-folium
+plotly
+numpy
